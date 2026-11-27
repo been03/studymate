@@ -50,3 +50,4 @@ out/
 
 ### Local settings ###
 .env
+src/main/resources/application.properties
