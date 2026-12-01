@@ -78,3 +78,9 @@ com.studymate.studymate
 - **원인:** 로컬 개발 환경(`localhost`)과 운영 서버(`AWS RDS`)의 `application.properties` 설정 분리 및 민감 정보 보호 필요
 - **해결:** `git rm --cached`로 원격 저장소 추적을 해제하고 `.gitignore`에 등록하여 서버 설정 덮어쓰기 및 DB 계정 노출 방지
 - 👉 [상세 해결 과정 보러가기 (AWS 배포 7편)](https://blog.naver.com/hyebin0319/224484213559)
+
+---
+
+## 🎬 핵심 기능 시연 영상
+
+https://youtu.be/yTB2jzXoOhs
